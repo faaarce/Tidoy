@@ -323,10 +323,10 @@ struct DiscoveryNavigationHeader: View {
             }
             .padding(.horizontal)
         }
-        .padding(.top, 50) // Safe area padding
+        .padding(.top) // Safe area padding
         .padding(.bottom, 12)
         .background(
-            Color(UIColor.systemBackground)
+          Color.appBackground
                 .ignoresSafeArea(edges: .top)
         )
     }
